@@ -1,0 +1,337 @@
+{
+  "app": {
+    "appLinkName": "channel-sales-pro",
+    "ownerName": "5432demo1evasoftwaresolution",
+    "environment": "development"
+  },
+  "forms": {
+    "Settings": {
+      "linkName": "settings",
+      "fields": [
+        "industry_label",
+        "channel_names",
+        "base_unit",
+        "alt_unit",
+        "unit_conversion",
+        "modules_on_off",
+        "show_price",
+        "otp_mode",
+        "geofence_metres",
+        "escalation_hours",
+        "ERP_Type"
+      ]
+    },
+    "Employee": {
+      "linkName": "employee",
+      "fields": [
+        "name",
+        "zoho_user",
+        "role",
+        "manager",
+        "territories",
+        "mobile",
+        "target_per_period"
+      ]
+    },
+    "Territory": {
+      "linkName": "territory",
+      "fields": [
+        "name",
+        "region",
+        "parent_territory"
+      ]
+    },
+    "Dealer": {
+      "linkName": "dealer",
+      "fields": [
+        "dealer_code",
+        "firm_name",
+        "type",
+        "parent_dealer",
+        "owner",
+        "mobile",
+        "gstin",
+        "pan",
+        "billing_address",
+        "geo_location",
+        "territory",
+        "assigned_salesperson",
+        "credit_limit",
+        "outstanding",
+        "overdue",
+        "ageing_0_30",
+        "ageing_31_60",
+        "ageing_61_90",
+        "ageing_90_plus",
+        "status",
+        "last_order_date"
+      ]
+    },
+    "Ship_To": {
+      "linkName": "ship_to",
+      "fields": [
+        "dealer",
+        "site_name",
+        "address",
+        "city",
+        "pin",
+        "site_contact",
+        "phone",
+        "geo_location",
+        "truck_access",
+        "status",
+        "erp_ship_to_code"
+      ]
+    },
+    "Product": {
+      "linkName": "product",
+      "fields": [
+        "code",
+        "name",
+        "category",
+        "grade",
+        "size",
+        "pattern",
+        "base_unit",
+        "alt_unit",
+        "conversion",
+        "price",
+        "active",
+        "erp_ref"
+      ]
+    },
+    "Supply_Point": {
+      "linkName": "supply_point",
+      "fields": [
+        "code",
+        "name",
+        "location",
+        "products_available",
+        "erp_ref"
+      ]
+    },
+    "Offer": {
+      "linkName": "offer",
+      "fields": [
+        "name",
+        "type",
+        "products",
+        "valid_from",
+        "valid_to",
+        "slab_table",
+        "shift_from_product",
+        "shift_to_product",
+        "benefit_text",
+        "eligible_dealer_types",
+        "eligible_territories"
+      ]
+    },
+    "Target": {
+      "linkName": "target",
+      "fields": [
+        "employee",
+        "dealer",
+        "period",
+        "from_date",
+        "to_date",
+        "quantity_target",
+        "value_target"
+      ]
+    },
+    "Sales_Order": {
+      "linkName": "sales_order",
+      "fields": [
+        "order_no",
+        "dealer",
+        "ship_to",
+        "source",
+        "supply_point",
+        "booked_by",
+        "visit",
+        "status",
+        "credit_check_result",
+        "approver",
+        "remarks",
+        "photo",
+        "total_base_qty",
+        "total_alt_qty",
+        "erp_so_no",
+        "rejection_reason",
+        "erp_ref",
+        "order_lines"
+      ]
+    },
+    "Visit": {
+      "linkName": "visit",
+      "fields": [
+        "salesperson",
+        "dealer_or_prospect",
+        "planned_date",
+        "planned_by",
+        "purpose",
+        "status",
+        "check_in_time",
+        "check_in_latitude",
+        "check_in_longitude",
+        "distance_from_dealer",
+        "otp_verified",
+        "otp_time",
+        "check_out_time",
+        "check_out_latitude",
+        "check_out_longitude",
+        "outcome",
+        "payment_promise_amount",
+        "payment_promise_date",
+        "notes",
+        "photos"
+      ]
+    },
+    "Attendance": {
+      "linkName": "attendance",
+      "fields": [
+        "employee",
+        "date",
+        "sign_in_time",
+        "sign_in_latitude",
+        "sign_in_longitude",
+        "selfie",
+        "sign_out_time",
+        "sign_out_latitude",
+        "sign_out_longitude",
+        "hours_worked",
+        "km_travelled",
+        "missed_visit_reason",
+        "pushed_to_zoho_people"
+      ]
+    },
+    "Dealer_Onboarding": {
+      "linkName": "dealer_onboarding",
+      "fields": [
+        "dealer_code",
+        "firm_name",
+        "type",
+        "parent_dealer",
+        "owner",
+        "mobile",
+        "gstin",
+        "pan",
+        "billing_address",
+        "geo_location",
+        "territory",
+        "assigned_salesperson",
+        "credit_limit",
+        "outstanding",
+        "overdue",
+        "ageing_0_30",
+        "ageing_31_60",
+        "ageing_61_90",
+        "ageing_90_plus",
+        "status",
+        "last_order_date",
+        "gst_certificate",
+        "pan_document",
+        "owner_id",
+        "shop_photo",
+        "cancelled_cheque",
+        "itr_3_years",
+        "bank_account",
+        "ifsc",
+        "bank",
+        "branch",
+        "gst_verification_response",
+        "mobile_otp_verified",
+        "stage",
+        "approval_history",
+        "created_dealer"
+      ]
+    },
+    "Communication_Log": {
+      "linkName": "communication_log",
+      "fields": [
+        "dealer",
+        "item_shared",
+        "period",
+        "channel",
+        "sent_by",
+        "sent_time",
+        "delivery_status",
+        "file"
+      ]
+    },
+    "Order_Status_History": {
+      "linkName": "order_status_history",
+      "fields": [
+        "order",
+        "from_status",
+        "to_status",
+        "by",
+        "time",
+        "remarks"
+      ]
+    },
+    "Integration_Log": {
+      "linkName": "integration_log",
+      "fields": [
+        "request",
+        "response",
+        "status",
+        "retries"
+      ]
+    },
+    "Approval_Matrix": {
+      "linkName": "approval_matrix",
+      "fields": [
+        "process",
+        "level",
+        "role",
+        "value_threshold"
+      ]
+    }
+  },
+  "reports": {
+    "All_Service_Task": {
+      "linkName": "REPLACE_IF_USED"
+    },
+    "Dealer_Report": {
+      "linkName": "REPLACE_WITH_ACTUAL_DEALER_REPORT_LINK_NAME"
+    },
+    "Sales_Order_Report": {
+      "linkName": "REPLACE_WITH_ACTUAL_SALES_ORDER_REPORT_LINK_NAME"
+    },
+    "Visit_Report": {
+      "linkName": "REPLACE_WITH_ACTUAL_VISIT_REPORT_LINK_NAME"
+    }
+  },
+  "subforms": {
+    "Order_Lines": {
+      "parent_form": "Sales_Order",
+      "link_name": "Order_Lines",
+      "fields": [
+        "product",
+        "qty_base_unit",
+        "qty_alt_unit",
+        "rate",
+        "line_value",
+        "offer"
+      ]
+    },
+    "Slab_Table": {
+      "parentForm": "Offer",
+      "fields": [
+        "From_Qty",
+        "To_Qty",
+        "Benefit"
+      ]
+    }
+  },
+  "notes": [
+    "App owner and app link name were populated from the user-provided Creator app URL.",
+    "Form link names were populated from the Creator form-builder URLs/screenshots supplied by the user.",
+    "Settings field link names use lowercase snake_case except ERP_Type, which the user confirmed is capitalized.",
+    "Sales_Order field link names should be treated as matching the user's Creator field names; verify capitalization in Creator before enabling live calls.",
+    "The current screenshots do not expose every field link name, so remaining field link names are provisional lower_snake_case mappings and must be checked in Creator.",
+    "Report link names are not yet confirmed; replace the placeholders with the actual report link names.",
+    "This package includes SDK integration code, but live API access still requires deployment as a Creator widget and authorization in the user's Creator account.",
+    "Sales_Order screenshot verified Order No field link name as order_no (Auto Number). Order_Lines subform is present and its visible fields are Product, Qty_Base_Unit, Qty_Alt_Unit, Rate, Line_Value, Offer; link names provisionally mapped to lowercase snake_case."
+  ]
+}

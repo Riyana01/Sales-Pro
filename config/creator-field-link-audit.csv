@@ -1,0 +1,207 @@
+Form,Form link name,Field display name,Configured field link name,Verification status
+Settings,settings,industry label,industry_label,CHECK IN CREATOR
+Settings,settings,channel names,channel_names,CHECK IN CREATOR
+Settings,settings,base unit,base_unit,CHECK IN CREATOR
+Settings,settings,alt unit,alt_unit,CHECK IN CREATOR
+Settings,settings,unit conversion,unit_conversion,CHECK IN CREATOR
+Settings,settings,modules on off,modules_on_off,CHECK IN CREATOR
+Settings,settings,show price,show_price,CHECK IN CREATOR
+Settings,settings,otp mode,otp_mode,CHECK IN CREATOR
+Settings,settings,geofence metres,geofence_metres,CHECK IN CREATOR
+Settings,settings,escalation hours,escalation_hours,CHECK IN CREATOR
+Settings,settings,ERP Type,ERP_Type,CHECK IN CREATOR
+Employee,employee,name,name,CHECK IN CREATOR
+Employee,employee,zoho user,zoho_user,CHECK IN CREATOR
+Employee,employee,role,role,CHECK IN CREATOR
+Employee,employee,manager,manager,CHECK IN CREATOR
+Employee,employee,territories,territories,CHECK IN CREATOR
+Employee,employee,mobile,mobile,CHECK IN CREATOR
+Employee,employee,target per period,target_per_period,CHECK IN CREATOR
+Territory,territory,name,name,CHECK IN CREATOR
+Territory,territory,region,region,CHECK IN CREATOR
+Territory,territory,parent territory,parent_territory,CHECK IN CREATOR
+Dealer,dealer,dealer code,dealer_code,CHECK IN CREATOR
+Dealer,dealer,firm name,firm_name,CHECK IN CREATOR
+Dealer,dealer,type,type,CHECK IN CREATOR
+Dealer,dealer,parent dealer,parent_dealer,CHECK IN CREATOR
+Dealer,dealer,owner,owner,CHECK IN CREATOR
+Dealer,dealer,mobile,mobile,CHECK IN CREATOR
+Dealer,dealer,gstin,gstin,CHECK IN CREATOR
+Dealer,dealer,pan,pan,CHECK IN CREATOR
+Dealer,dealer,billing address,billing_address,CHECK IN CREATOR
+Dealer,dealer,geo location,geo_location,CHECK IN CREATOR
+Dealer,dealer,territory,territory,CHECK IN CREATOR
+Dealer,dealer,assigned salesperson,assigned_salesperson,CHECK IN CREATOR
+Dealer,dealer,credit limit,credit_limit,CHECK IN CREATOR
+Dealer,dealer,outstanding,outstanding,CHECK IN CREATOR
+Dealer,dealer,overdue,overdue,CHECK IN CREATOR
+Dealer,dealer,ageing 0 30,ageing_0_30,CHECK IN CREATOR
+Dealer,dealer,ageing 31 60,ageing_31_60,CHECK IN CREATOR
+Dealer,dealer,ageing 61 90,ageing_61_90,CHECK IN CREATOR
+Dealer,dealer,ageing 90 plus,ageing_90_plus,CHECK IN CREATOR
+Dealer,dealer,status,status,CHECK IN CREATOR
+Dealer,dealer,last order date,last_order_date,CHECK IN CREATOR
+Ship_To,ship_to,dealer,dealer,CHECK IN CREATOR
+Ship_To,ship_to,site name,site_name,CHECK IN CREATOR
+Ship_To,ship_to,address,address,CHECK IN CREATOR
+Ship_To,ship_to,city,city,CHECK IN CREATOR
+Ship_To,ship_to,pin,pin,CHECK IN CREATOR
+Ship_To,ship_to,site contact,site_contact,CHECK IN CREATOR
+Ship_To,ship_to,phone,phone,CHECK IN CREATOR
+Ship_To,ship_to,geo location,geo_location,CHECK IN CREATOR
+Ship_To,ship_to,truck access,truck_access,CHECK IN CREATOR
+Ship_To,ship_to,status,status,CHECK IN CREATOR
+Ship_To,ship_to,erp ship to code,erp_ship_to_code,CHECK IN CREATOR
+Product,product,code,code,CHECK IN CREATOR
+Product,product,name,name,CHECK IN CREATOR
+Product,product,category,category,CHECK IN CREATOR
+Product,product,grade,grade,CHECK IN CREATOR
+Product,product,size,size,CHECK IN CREATOR
+Product,product,pattern,pattern,CHECK IN CREATOR
+Product,product,base unit,base_unit,CHECK IN CREATOR
+Product,product,alt unit,alt_unit,CHECK IN CREATOR
+Product,product,conversion,conversion,CHECK IN CREATOR
+Product,product,price,price,CHECK IN CREATOR
+Product,product,active,active,CHECK IN CREATOR
+Product,product,erp ref,erp_ref,CHECK IN CREATOR
+Supply_Point,supply_point,code,code,CHECK IN CREATOR
+Supply_Point,supply_point,name,name,CHECK IN CREATOR
+Supply_Point,supply_point,location,location,CHECK IN CREATOR
+Supply_Point,supply_point,products available,products_available,CHECK IN CREATOR
+Supply_Point,supply_point,erp ref,erp_ref,CHECK IN CREATOR
+Offer,offer,name,name,CHECK IN CREATOR
+Offer,offer,type,type,CHECK IN CREATOR
+Offer,offer,products,products,CHECK IN CREATOR
+Offer,offer,valid from,valid_from,CHECK IN CREATOR
+Offer,offer,valid to,valid_to,CHECK IN CREATOR
+Offer,offer,slab table,slab_table,CHECK IN CREATOR
+Offer,offer,shift from product,shift_from_product,CHECK IN CREATOR
+Offer,offer,shift to product,shift_to_product,CHECK IN CREATOR
+Offer,offer,benefit text,benefit_text,CHECK IN CREATOR
+Offer,offer,eligible dealer types,eligible_dealer_types,CHECK IN CREATOR
+Offer,offer,eligible territories,eligible_territories,CHECK IN CREATOR
+Target,target,employee,employee,CHECK IN CREATOR
+Target,target,dealer,dealer,CHECK IN CREATOR
+Target,target,period,period,CHECK IN CREATOR
+Target,target,from date,from_date,CHECK IN CREATOR
+Target,target,to date,to_date,CHECK IN CREATOR
+Target,target,quantity target,quantity_target,CHECK IN CREATOR
+Target,target,value target,value_target,CHECK IN CREATOR
+Sales_Order,sales_order,order no,order_no,VERIFIED
+Sales_Order,sales_order,dealer,dealer,CHECK IN CREATOR
+Sales_Order,sales_order,ship to,ship_to,CHECK IN CREATOR
+Sales_Order,sales_order,source,source,CHECK IN CREATOR
+Sales_Order,sales_order,supply point,supply_point,CHECK IN CREATOR
+Sales_Order,sales_order,booked by,booked_by,CHECK IN CREATOR
+Sales_Order,sales_order,visit,visit,CHECK IN CREATOR
+Sales_Order,sales_order,status,status,CHECK IN CREATOR
+Sales_Order,sales_order,credit check result,credit_check_result,CHECK IN CREATOR
+Sales_Order,sales_order,approver,approver,CHECK IN CREATOR
+Sales_Order,sales_order,remarks,remarks,CHECK IN CREATOR
+Sales_Order,sales_order,photo,photo,CHECK IN CREATOR
+Sales_Order,sales_order,total base qty,total_base_qty,CHECK IN CREATOR
+Sales_Order,sales_order,total alt qty,total_alt_qty,CHECK IN CREATOR
+Sales_Order,sales_order,erp so no,erp_so_no,CHECK IN CREATOR
+Sales_Order,sales_order,rejection reason,rejection_reason,CHECK IN CREATOR
+Sales_Order,sales_order,erp ref,erp_ref,CHECK IN CREATOR
+Sales_Order,sales_order,order lines,order_lines,CHECK IN CREATOR
+Visit,visit,salesperson,salesperson,CHECK IN CREATOR
+Visit,visit,dealer or prospect,dealer_or_prospect,CHECK IN CREATOR
+Visit,visit,planned date,planned_date,CHECK IN CREATOR
+Visit,visit,planned by,planned_by,CHECK IN CREATOR
+Visit,visit,purpose,purpose,CHECK IN CREATOR
+Visit,visit,status,status,CHECK IN CREATOR
+Visit,visit,check in time,check_in_time,CHECK IN CREATOR
+Visit,visit,check in latitude,check_in_latitude,CHECK IN CREATOR
+Visit,visit,check in longitude,check_in_longitude,CHECK IN CREATOR
+Visit,visit,distance from dealer,distance_from_dealer,CHECK IN CREATOR
+Visit,visit,otp verified,otp_verified,CHECK IN CREATOR
+Visit,visit,otp time,otp_time,CHECK IN CREATOR
+Visit,visit,check out time,check_out_time,CHECK IN CREATOR
+Visit,visit,check out latitude,check_out_latitude,CHECK IN CREATOR
+Visit,visit,check out longitude,check_out_longitude,CHECK IN CREATOR
+Visit,visit,outcome,outcome,CHECK IN CREATOR
+Visit,visit,payment promise amount,payment_promise_amount,CHECK IN CREATOR
+Visit,visit,payment promise date,payment_promise_date,CHECK IN CREATOR
+Visit,visit,notes,notes,CHECK IN CREATOR
+Visit,visit,photos,photos,CHECK IN CREATOR
+Attendance,attendance,employee,employee,CHECK IN CREATOR
+Attendance,attendance,date,date,CHECK IN CREATOR
+Attendance,attendance,sign in time,sign_in_time,CHECK IN CREATOR
+Attendance,attendance,sign in latitude,sign_in_latitude,CHECK IN CREATOR
+Attendance,attendance,sign in longitude,sign_in_longitude,CHECK IN CREATOR
+Attendance,attendance,selfie,selfie,CHECK IN CREATOR
+Attendance,attendance,sign out time,sign_out_time,CHECK IN CREATOR
+Attendance,attendance,sign out latitude,sign_out_latitude,CHECK IN CREATOR
+Attendance,attendance,sign out longitude,sign_out_longitude,CHECK IN CREATOR
+Attendance,attendance,hours worked,hours_worked,CHECK IN CREATOR
+Attendance,attendance,km travelled,km_travelled,CHECK IN CREATOR
+Attendance,attendance,missed visit reason,missed_visit_reason,CHECK IN CREATOR
+Attendance,attendance,pushed to zoho people,pushed_to_zoho_people,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,dealer code,dealer_code,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,firm name,firm_name,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,type,type,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,parent dealer,parent_dealer,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,owner,owner,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,mobile,mobile,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,gstin,gstin,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,pan,pan,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,billing address,billing_address,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,geo location,geo_location,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,territory,territory,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,assigned salesperson,assigned_salesperson,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,credit limit,credit_limit,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,outstanding,outstanding,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,overdue,overdue,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,ageing 0 30,ageing_0_30,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,ageing 31 60,ageing_31_60,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,ageing 61 90,ageing_61_90,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,ageing 90 plus,ageing_90_plus,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,status,status,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,last order date,last_order_date,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,gst certificate,gst_certificate,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,pan document,pan_document,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,owner id,owner_id,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,shop photo,shop_photo,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,cancelled cheque,cancelled_cheque,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,itr 3 years,itr_3_years,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,bank account,bank_account,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,ifsc,ifsc,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,bank,bank,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,branch,branch,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,gst verification response,gst_verification_response,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,mobile otp verified,mobile_otp_verified,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,stage,stage,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,approval history,approval_history,CHECK IN CREATOR
+Dealer_Onboarding,dealer_onboarding,created dealer,created_dealer,CHECK IN CREATOR
+Communication_Log,communication_log,dealer,dealer,CHECK IN CREATOR
+Communication_Log,communication_log,item shared,item_shared,CHECK IN CREATOR
+Communication_Log,communication_log,period,period,CHECK IN CREATOR
+Communication_Log,communication_log,channel,channel,CHECK IN CREATOR
+Communication_Log,communication_log,sent by,sent_by,CHECK IN CREATOR
+Communication_Log,communication_log,sent time,sent_time,CHECK IN CREATOR
+Communication_Log,communication_log,delivery status,delivery_status,CHECK IN CREATOR
+Communication_Log,communication_log,file,file,CHECK IN CREATOR
+Order_Status_History,order_status_history,order,order,CHECK IN CREATOR
+Order_Status_History,order_status_history,from status,from_status,CHECK IN CREATOR
+Order_Status_History,order_status_history,to status,to_status,CHECK IN CREATOR
+Order_Status_History,order_status_history,by,by,CHECK IN CREATOR
+Order_Status_History,order_status_history,time,time,CHECK IN CREATOR
+Order_Status_History,order_status_history,remarks,remarks,CHECK IN CREATOR
+Integration_Log,integration_log,request,request,CHECK IN CREATOR
+Integration_Log,integration_log,response,response,CHECK IN CREATOR
+Integration_Log,integration_log,status,status,CHECK IN CREATOR
+Integration_Log,integration_log,retries,retries,CHECK IN CREATOR
+Approval_Matrix,approval_matrix,process,process,CHECK IN CREATOR
+Approval_Matrix,approval_matrix,level,level,CHECK IN CREATOR
+Approval_Matrix,approval_matrix,role,role,CHECK IN CREATOR
+Approval_Matrix,approval_matrix,value threshold,value_threshold,CHECK IN CREATOR
+Sales_Order.Order_Lines,Order_Lines,product,product,CHECK IN CREATOR
+Sales_Order.Order_Lines,Order_Lines,qty base unit,qty_base_unit,CHECK IN CREATOR
+Sales_Order.Order_Lines,Order_Lines,qty alt unit,qty_alt_unit,CHECK IN CREATOR
+Sales_Order.Order_Lines,Order_Lines,rate,rate,CHECK IN CREATOR
+Sales_Order.Order_Lines,Order_Lines,line value,line_value,CHECK IN CREATOR
+Sales_Order.Order_Lines,Order_Lines,offer,offer,CHECK IN CREATOR
+Offer.Slab_Table,Slab_Table,From Qty,From_Qty,CHECK IN CREATOR
+Offer.Slab_Table,Slab_Table,To Qty,To_Qty,CHECK IN CREATOR
+Offer.Slab_Table,Slab_Table,Benefit,Benefit,CHECK IN CREATOR

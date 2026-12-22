@@ -1,0 +1,16 @@
+.dim{background:#6b7280;padding-bottom:0}.shade{height:56px}
+.sheet{background:#fff;border-radius:24px 24px 0 0;min-height:calc(100vh - 56px);padding:8px 16px 110px}
+.grab{width:40px;height:4px;border-radius:4px;background:#d1d5db;margin:4px auto 14px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.top .mute{margin-bottom:4px}.top h2{font-size:22px;line-height:1.2}
+.tb{display:flex;gap:8px;flex:none}.tb a{border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600;min-height:40px}
+.track{display:flex;justify-content:space-between;margin:20px 0}.track div{flex:1;text-align:center;font-size:11px;color:var(--mute)}
+.track i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid #d1d5db;margin:0 auto 6px;font-style:normal;font-size:13px;color:#fff}
+.track .done i{background:var(--green);border-color:var(--green)}.track .cur i{border-color:var(--blue)}.track .cur{color:var(--ink);font-weight:600}
+.lines{border:1px solid var(--line);border-radius:14px}.lines>div{display:flex;justify-content:space-between;padding:14px;border-bottom:1px solid var(--line)}.lines>div:last-child{border:0;color:var(--mute)}
+.credit{background:#f9fafb;border-radius:14px;padding:14px;margin-top:16px}.cbar{height:8px;border-radius:8px;background:#e5e7eb;display:flex;overflow:hidden;margin:12px 0}
+.cbar i{display:block;background:var(--ink)}.cbar i+i{background:var(--blue)}
+.three{display:flex;justify-content:space-between}.three div{font-size:12px;color:var(--mute)}.three b{display:block;font-size:17px;color:var(--ink)}
+.hint{background:var(--green-soft);color:#065f46;border-radius:14px;padding:14px;margin-top:14px}
+.sfoot{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:440px;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:8px;padding:12px 16px}
+.sfoot button{border-radius:12px;min-height:46px;font:600 15px Inter;border:1px solid var(--line);background:#fff;cursor:pointer}
+.sfoot .rej{color:var(--red)}.sfoot .ok{background:var(--blue);border-color:var(--blue);color:#fff}

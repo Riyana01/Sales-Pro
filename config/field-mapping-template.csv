@@ -1,0 +1,28 @@
+Form,Field display label,Proposed field link name,Actual Creator field link name,Verified
+Settings,Industry label,Industry_Label,,NO
+Settings,Channel names,Channel_Names,,NO
+Settings,Show price,Show_Price,,NO
+Employee,Name,Name,,NO
+Employee,Zoho user,Zoho_User,,NO
+Employee,Role,Role,,NO
+Employee,Manager,Manager,,NO
+Employee,Territories,Territories,,NO
+Dealer,Dealer code,Dealer_Code,,NO
+Dealer,Firm name,Firm_Name,,NO
+Dealer,Credit limit,Credit_Limit,,NO
+Dealer,Outstanding,Outstanding,,NO
+Dealer,Overdue,Overdue,,NO
+Sales_Order,Order no,Order_No,,NO
+Sales_Order,Dealer,Dealer,,NO
+Sales_Order,Status,Status,,NO
+Sales_Order,Order lines,Order_Lines,,NO
+Visit,Salesperson,Salesperson,,NO
+Visit,Status,Status,,NO
+Attendance,Employee,Employee,,NO
+Attendance,Sign in time,Sign_In_Time,,NO
+Ship_To,Dealer,Dealer,,NO
+Ship_To,Site name,Site_Name,,NO
+Product,Code,Code,,NO
+Product,Name,Name,,NO
+Offer,Name,Name,,NO
+Target,Period,Period,,NO
